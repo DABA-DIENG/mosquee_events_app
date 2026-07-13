@@ -1,0 +1,39 @@
+name: mosquee_events_app
+description: "Application de Gestion des Événements Religieux."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Firebase
+  firebase_core: ^4.11.0
+  cloud_firestore: ^6.6.0
+  firebase_auth: ^6.5.4
+  firebase_storage: ^13.4.3
+  firebase_messaging: ^16.4.1
+
+  # Gestion d'état
+  flutter_riverpod: ^3.3.2
+
+  # Date
+  intl: ^0.20.3
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+
+flutter:
+  uses-material-design: true

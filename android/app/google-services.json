@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "625547471033",
+    "project_id": "mosquee-events-app",
+    "storage_bucket": "mosquee-events-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:625547471033:android:b13c70925d331b9fe09368",
+        "android_client_info": {
+          "package_name": "com.example.mosquee_events_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFsEulWSGMT3GI-G-DtfBG02M9_pRrjjo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
